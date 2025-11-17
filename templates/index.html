@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Chatbot Toko Sepatu 👟</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body
+    class="bg-gradient-to-br from-slate-100 to-slate-200 flex items-center justify-center h-screen"
+  >
+    <div
+      class="bg-white rounded-2xl shadow-xl w-full max-w-md flex flex-col p-5"
+    >
+      <h2 class="text-2xl font-semibold text-blue-600 mb-3 text-center">
+        NIKIBOT
+      </h2>
+
+      <!-- Chat Messages -->
+      <div
+        id="messages"
+        class="flex-1 overflow-y-auto border border-gray-200 rounded-lg p-3 mb-3 min-h-[400px]"
+      >
+        <!-- Pesan akan muncul di sini -->
+      </div>
+
+      <!-- Input Box -->
+      <div class="flex space-x-2">
+        <input
+          id="userInput"
+          type="text"
+          placeholder="Ketik pesan..."
+          class="flex-1 border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          onkeydown="if (event.key === 'Enter') sendMessage()"
+        />
+        <button
+          onclick="sendMessage()"
+          class="bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg px-4 py-2 transition duration-200"
+        >
+          Kirim
+        </button>
+      </div>
+    </div>
+
+    <script src="../static/script.js"></script>
+  </body>
+</html>
